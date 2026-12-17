@@ -1,0 +1,35 @@
+{
+  "name": "backend-notification-service",
+  "version": "1.0.0",
+  "description": "Independent Internal Notification Microservice (OTP & Order Confirmation Emails, Templates, Logs)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "lint:syntax": "node --check src/server.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "microservices",
+    "notification",
+    "email",
+    "smtp",
+    "express"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "mongoose": "^9.13.5",
+    "nodemailer": "^10.6.7",
+    "pg": "^8.23.1",
+    "redis": "^6.4.0",
+    "serverless-http": "^4.0.0",
+    "swagger-jsdoc": "^6.3.0",
+    "swagger-ui-express": "^5.0.1",
+    "zod": "^4.6.7"
+  }
+}
